@@ -1,0 +1,11 @@
+region_id,region_name,population_k,affluence_index
+R01,Region 1,1326,0.62
+R02,Region 2,1060,0.53
+R03,Region 3,1494,0.4
+R04,Region 4,1330,0.76
+R05,Region 5,1295,0.34
+R06,Region 6,1244,0.81
+R07,Region 7,321,0.96
+R08,Region 8,666,0.3
+R09,Region 9,1438,0.99
+R10,Region 10,530,0.73
